@@ -1,5 +1,8 @@
-<br><p align="center"><img src="https://github.com/hauke96/METRO/blob/master/textures/MainMenu_TitleImage.png"><br>
-Welcome to the METRO wiki :D</p>
+<br><p align="center"><img src="https://github.com/hauke96/METRO/blob/master/textures/MainMenu_TitleImage.png"></p><br>
+
+Welcome to the METRO wiki :D
+These pages will lead you through the game and contain important informations about technical aspects and playful aspects.
+If you don't know what METRO is, just go on to the [next page](https://github.com/hauke96/METRO/wiki/What-is-METRO%3F) (this site does not contain any important information).
 
 ### What you'll find here
 This wiki is a (nearly) non-exhausting collections of information about the game METRO. In addition to a guide on how to play METRO, there'll also be some technical details about the code.
