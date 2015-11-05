@@ -1,0 +1,1 @@
+For those who didn't read the [README.md](https://github.com/hauke96/METRO/blob/master/README.md), METRO stands for `Master of established transport railway operators` and is a small and simple structured railway/underground/metro simulator written in Java with the LibGDX library.
