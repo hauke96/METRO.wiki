@@ -7,7 +7,9 @@ Now you need trains. Buy trains in the [[train dialog|The train dialog]] and ass
 > **The following features aren't implemented yet!**
 
 > After assigning a line to the train, the game will calculate the frequency for an even spread of trains over the line. This calculation will only affect the line this new train is assigned to, all other lines stay unaffected which can cause problems because of to many trains using one track.<br>
-This problem can be solved by merging stations. When you build a station in the *van neumann neighborhood* of another station, these two will be merged into one station. This enables the feature of multi-track systems in a very easy way (more information on merged train stations in the [[stations|Train station]] page).
+This problem can be solved by merging stations. When you build a station in the *van neumann neighborhood* of another station, these two will be merged into one station. This enables the feature of multi-track systems in a very easy way.
+
+> More information on merged train stations in the [[stations|Train station]] page.
 
 # Goal of the game
 The goal is to earn as much money as you can and built a metro system as much complicated and well structured as you can.
