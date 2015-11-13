@@ -13,3 +13,6 @@ This problem can be solved by merging stations. When you build a station in the 
 
 # Goal of the game
 The goal is to earn as much money as you can and built a metro system as much complicated and well structured as you can.
+
+# Useful links
+afdsgh
