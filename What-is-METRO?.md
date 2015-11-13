@@ -18,4 +18,4 @@ This problem can be solved by merging stations. When you build a station in the 
 > More information on merged train stations in the [[stations|Train station]] page.
 
 # Goal of the game
-The goal is to earn as much money as you can and built a metro system as much complicated and well structured as you can.
+The goal is to earn as much money as you can and built a metro system that is as much complicated and well structured as you can.
