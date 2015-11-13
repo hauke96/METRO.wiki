@@ -1,4 +1,10 @@
-For those who didn't read the [README.md](https://github.com/hauke96/METRO/blob/master/README.md), METRO stands for `Master of established transport railway operators` and is a small and simple structured railway/underground/metro simulator written in Java with the LibGDX library.
+For those who *didn't* read the [README.md](https://github.com/hauke96/METRO/blob/master/README.md), METRO stands for `Master of established transport railway operators` and is **a small and simple structured railway/underground/metro simulator** written in Java with the LibGDX library.
+
+# Useful links
+The articles in this list can be read in the given order to get a good overview of the game.
+* [What is METRO?](https://github.com/hauke96/METRO/wiki/What-is-METRO%3F)
+* [The track placing tool](https://github.com/hauke96/METRO/wiki/The-track-placing-tool)
+
 # Game history
 In the beginning, there are just some [[concentration rings|Concentration_rings]] in the city. Now you have to build a railway system.<br>
 First of all you need tracks that can be used by trains. Build them with the [[track placing tool|The track placing tool]]. To make things clearer, you need [[train lines|Train lines]] in order to say where trains have to drive. Use the [[line creation tool|Train line managing]] to create train lines.<br>
@@ -13,6 +19,3 @@ This problem can be solved by merging stations. When you build a station in the 
 
 # Goal of the game
 The goal is to earn as much money as you can and built a metro system as much complicated and well structured as you can.
-
-# Useful links
-afdsgh
