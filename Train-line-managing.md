@@ -2,19 +2,22 @@ The line creation tool is actually just a dialog to create [[train lines]]. Just
 
 The dialog contains a list of all lines and controls to change the important values of the line. While creating or changing a line, you can interact with the tracks (s.[below](create-a-line)).
 
-* [](create-a-line)
+* [Create a line](create-a-line)
+* [Edit a line](edit-a-line)
+* [Remove a line](remove-a-line)
+* [Error messages](error-messages)
 
 ![](http://hauke-stieler.de/public/METRO/wiki/line_creation_tool.png)
 
 # Create a line
 To create a new line, the requirement are the tracks which should be assigned to the line. After building tracks, just click on the *Create line*-button and select each [[node]] of the track. After selecting all nodes, you must choose a *name* for the line. Last but not least a Line needs a *color*. There's a default color (light blue aka metro blue) but you can also choose on a color that's **not used yet**.
 
-# Edit lines
+# Edit a line
 You can also edit lines by clicking on the *Edit line*-button :o
 
 Now you can change everything you can change while [creating a line](create-a-line).
 
-# Remove Lines
+# Remove a line
 Removing a train line is very complicated: First you have to click on a line and *then* click on the *Remove line*-button.
 
 # Error messages
