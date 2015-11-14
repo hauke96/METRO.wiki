@@ -6,6 +6,6 @@ Currently stations are pretty senseless because you can't do anything with them.
 
 > **These features aren't implemented yet**
 
-> When you build a station in the van neumann neighborhood of another station, these two will be merged into one station. This enables the feature of multi-track systems in a very easy way.
+> When you build a station in the *van neumann neighborhood* of another station, these two will be merged into one station. This enables the feature of multi-track systems in a very easy way.
 
 > More information on merged train stations in the [[stations]] page.
