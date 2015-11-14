@@ -8,6 +8,7 @@ The dialog contains a list of all lines and controls to change the important val
 * [Edit a line](#edit-a-line)
 * [Remove a line](#remove-a-line)
 * [Error messages](#error-messages)
+* [Trivia](#trivia)
 
 This is the dialog when you open it. On the top left corner is the icon of the toolbar:
 
@@ -34,3 +35,6 @@ Because `METRO` needs a special format of line, there are a few error messages d
 | Please enter a name! | Every line need a name, so just do what `METRO` tells you! Btw: The line is the unique identifier of the line so it has to be unique. |
 | Train Line is not valid! | Interesting message with the most complicated reason of these error messages:<br><ul><li> A line has to have at least two nodes</li><li>A line must have exact two nodes with one neighbor node of the same line (meaning: has to have exactly two ends. Not one, not three, *two*)</li></ul> |
 | No duplicate colors are allowed! | A color can only appear only once. |
+
+# Trivia
+The symbol of the *line creation tool* is the icon of git with an additional branch in a lighter gray.
