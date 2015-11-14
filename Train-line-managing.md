@@ -2,10 +2,14 @@ The line creation tool is actually just a dialog to create [[train lines]]. Just
 
 The dialog contains a list of all lines and controls to change the important values of the line. While creating or changing a line, you can interact with the tracks (s. [Create a line](#create-a-line) ).
 
+**Table of content:**
+
 * [Create a line](#create-a-line)
 * [Edit a line](#edit-a-line)
 * [Remove a line](#remove-a-line)
 * [Error messages](#error-messages)
+
+This is the dialog when you open it. On the top left corner is the icon of the toolbar:
 
 ![](http://hauke-stieler.de/public/METRO/wiki/line_creation_tool.png)
 
