@@ -11,7 +11,7 @@ The dialog contains a list of all lines and controls to change the important val
 
 This is the dialog when you open it. On the top left corner is the icon of the toolbar:
 
-![](http://hauke-stieler.de/public/METRO/wiki/line_creation_tojol.png)
+![](http://hauke-stieler.de/public/METRO/wiki/line_creation_tool.png)
 
 # Create a line
 To create a new line, the requirement are the tracks which should be assigned to the line. After building tracks, just click on the *Create line*-button and select each [[node]] of the track. After selecting all nodes, you must choose a *name* for the line. Last but not least a Line needs a *color*. There's a default color (light blue aka metro blue) but you can also choose on a color that's **not used yet**.
