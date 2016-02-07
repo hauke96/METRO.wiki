@@ -6,7 +6,7 @@ The articles in this list can be read in the given order to get a good overview 
 * [The track placing tool](https://github.com/hauke96/METRO/wiki/The-track-placing-tool)
 
 # Game history
-In the beginning, there are just some [[concentration rings|Concentration_rings]] in the city. Now you have to build a railway system.<br>
+In the beginning, there are just some [[concentration rings|Concentration rings]] in the city. Now you have to build a railway system.<br>
 First of all you need tracks that can be used by trains. Build them with the [[track placing tool|The track placing tool]]. To make things clearer, you need [[train lines|Train lines]] in order to say where trains have to drive. Use the [[line creation tool|Train line managing]] to create train lines.<br>
 After building tracks, the trains need [[stations|Train station]] where they can stop at. Use the [[station placing tool|Station managing]] to build stations. These stations costs a bit and have to be placed at strategically positions.<br>
 Now you need trains. Buy trains in the [[train dialog|The train dialog]] and assign a line to them. You can also change the assignment there.<br>
